@@ -1,0 +1,9 @@
+# Never commit secrets / credentials
+secrets.py
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Scraps / temp
+tmp/
